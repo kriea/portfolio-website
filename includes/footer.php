@@ -1,6 +1,7 @@
 <hr>
 <footer>
-    <p>&copy; <?= date('Y'); ?> My Portfolio</p>
+    <p>&copy; <?= date('Y'); ?> Kriea</p>
 </footer>
 </body>
+
 </html>
